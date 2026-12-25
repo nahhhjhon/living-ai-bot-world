@@ -1,0 +1,1054 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Living AI Bot World — Your AI Team. Your Living City. Your Automation Studio.</title>
+  <meta name="description" content="Living AI Bot World by Stickman Productions is a local-first AI automation workspace inside a living pixel-art city: coordinate specialized AI bot workers, produce videos, review work and approve important actions. Explore features, bots, real previews and pricing.">
+  <meta name="author" content="Jhon Marson D. Simbulas — Stickman Productions">
+  <meta name="theme-color" content="#060b1c">
+  <meta name="color-scheme" content="dark">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Living AI Bot World — Your AI Team. Your Living City. Your Automation Studio.">
+  <meta property="og:description" content="A local-first AI workspace and living pixel-art city: specialized bot workers, video production, quality checks and human approvals. v9.0 shipping now; v9.3 preview in development.">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="64x64" href="assets/icons/favicon.png">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <link rel="preload" as="image" href="assets/images/hero-city.webp" fetchpriority="high">
+  <link rel="stylesheet" href="styles.css">
+  <script src="config.js"></script>
+  <script src="script.js" defer></script>
+</head>
+<body id="top" class="site-body">
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- ============================================================ SVG icon sprite -->
+  <svg class="svg-sprite" aria-hidden="true" focusable="false" width="0" height="0">
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-8l-4.5 3.5V16H6a2 2 0 0 1-2-2z"/><path d="M8 8.5h8M8 11.5h5"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 19v-1.5a3.5 3.5 0 0 0-3.5-3.5h-5A3.5 3.5 0 0 0 4 17.5V19"/><circle cx="10" cy="8" r="3.2"/><path d="M20 19v-1.5a3.5 3.5 0 0 0-2.6-3.4"/><path d="M15.5 5.2a3.2 3.2 0 0 1 0 5.6"/></symbol>
+    <symbol id="i-city" viewBox="0 0 24 24"><path d="M3 20.5h18"/><path d="M5 20.5V8.5l5-2.5v14.5"/><path d="M10 20.5V11l5.5 2v7.5"/><path d="M15.5 20.5V5.5l4.5 2v13"/><path d="M7.2 10.5h.8M7.2 13.5h.8M7.2 16.5h.8M12.5 14h1M12.5 16.8h1M17.8 9h.8M17.8 12h.8"/></symbol>
+    <symbol id="i-film" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M8 5v14M16 5v14M3 9.5h5M3 14.5h5M16 9.5h5M16 14.5h5"/></symbol>
+    <symbol id="i-mic" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11.5a6.5 6.5 0 0 0 13 0M12 18v3M8.5 21h7"/></symbol>
+    <symbol id="i-sparkles" viewBox="0 0 24 24"><path d="M12 3l1.6 4.4L18 9l-4.4 1.6L12 15l-1.6-4.4L6 9l4.4-1.6z"/><path d="M18.5 14.5l.8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8z"/><path d="M5 15l.6 1.6 1.6.6-1.6.6L5 19.4l-.6-1.6-1.6-.6 1.6-.6z"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><path d="M9 7l-5 5 5 5M15 7l5 5-5 5M13.5 5l-3 14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l7.5 3v5.5c0 4.3-3 7.6-7.5 9.5-4.5-1.9-7.5-5.2-7.5-9.5V6z"/><path d="M8.7 12.2l2.3 2.3 4.3-4.5"/></symbol>
+    <symbol id="i-grid" viewBox="0 0 24 24"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20h16M7 16v-4M12 16V8M17 16v-6"/><path d="M5.5 9.5l4.5-3 3.5 2.2 5-4"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><rect x="6.5" y="2.8" width="11" height="18.4" rx="2.6"/><path d="M10.5 18.3h3"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.3 4.3L19 6.8"/></symbol>
+    <symbol id="i-cross" viewBox="0 0 24 24"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></symbol>
+    <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v4.5a1.5 1.5 0 0 1-1.5 1.5h-11A1.5 1.5 0 0 1 4 18.5v-11A1.5 1.5 0 0 1 5.5 6H10"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5.5" width="18" height="13" rx="2.5"/><path d="M4 7.5l8 6 8-6"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8.5" y="8.5" width="11.5" height="11.5" rx="2"/><path d="M15.5 8.5V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7.5a2 2 0 0 0 2 2h2.5"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></symbol>
+    <symbol id="i-chevron-left" viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></symbol>
+    <symbol id="i-chevron-right" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="10.5" width="14" height="10" rx="2.5"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5M12 14.5v2.5"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5.5M12 7.6v.4"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></symbol>
+    <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2.5L5 13.5h6l-1 8 8-11h-6z"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.5 2.3 3.8 5.2 3.8 8.5s-1.3 6.2-3.8 8.5c-2.5-2.3-3.8-5.2-3.8-8.5S9.5 5.8 12 3.5z"/></symbol>
+    <symbol id="i-briefcase" viewBox="0 0 24 24"><rect x="3.5" y="7.5" width="17" height="12" rx="2.5"/><path d="M9 7.5V6a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v1.5M3.5 12.5h17"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L12 16.9l-5.2 2.8 1-5.9-4.3-4.1 5.9-.8z"/></symbol>
+    <symbol id="i-facebook" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M13.5 21v-7.5h2.5l.4-3h-2.9V8.6c0-.9.3-1.5 1.6-1.5h1.5V4.3c-.3 0-1.2-.1-2.2-.1-2.2 0-3.7 1.3-3.7 3.8v2.5H8.2v3h2.5V21z"/></symbol>
+    <symbol id="i-messenger" viewBox="0 0 24 24"><path d="M12 4c-4.7 0-8.2 3.3-8.2 7.7 0 2.5 1.1 4.6 3 6v2.5l2.8-1.5c.8.2 1.6.3 2.4.3 4.7 0 8.2-3.3 8.2-7.7S16.7 4 12 4z"/><path d="M7.6 13.6l3.1-3.2 2.2 2.1 3.6-2.3-3.1 3.2-2.2-2.1z"/></symbol>
+    <symbol id="i-tiktok" viewBox="0 0 24 24"><path d="M14 4v10.3a3.4 3.4 0 1 1-3-3.4"/><path d="M14 4c.4 2.3 1.9 3.6 4.2 3.8"/></symbol>
+    <symbol id="i-youtube" viewBox="0 0 24 24"><rect x="2.5" y="5.5" width="19" height="13" rx="4"/><path d="M10 9.2l5 2.8-5 2.8z"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="3"/><path d="M8 10.5V16.5M8 7.6v.4M12 16.5v-3.3a2 2 0 0 1 4 0v3.3M12 10.5v6"/></symbol>
+    <symbol id="i-half" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 0 0 16z" fill="currentColor" stroke="none"/></symbol>
+  </svg>
+
+  <!-- ============================================================ background -->
+  <div class="bg-scene" aria-hidden="true">
+    <span class="orb orb--blue"></span>
+    <span class="orb orb--violet"></span>
+    <span class="orb orb--cyan"></span>
+    <div class="bg-grid"></div>
+    <div class="bg-noise"></div>
+  </div>
+  <div class="scroll-progress" aria-hidden="true"><span id="scroll-progress-bar"></span></div>
+
+  <!-- ============================================================ floating navigation -->
+  <header class="nav" id="site-nav">
+    <div class="nav__inner">
+      <a class="brand" href="#home" aria-label="Living AI Bot World — home">
+        <img src="assets/icons/icon-192.png" width="34" height="34" alt="" class="brand__mark">
+        <span class="brand__text">
+          <span class="brand__name">Living AI Bot World</span>
+          <span class="brand__sub">by Stickman Productions</span>
+        </span>
+      </a>
+
+      <nav class="nav__links" id="primary-nav" aria-label="Primary navigation">
+        <a href="#features" class="nav__link">Features</a>
+        <a href="#city" class="nav__link">City</a>
+        <a href="#bots" class="nav__link">Bots</a>
+        <a href="#demo" class="nav__link">Demo</a>
+        <a href="#pricing" class="nav__link">Pricing</a>
+        <a href="#resources" class="nav__link">Resources</a>
+        <a href="#faq" class="nav__link">FAQ</a>
+      </nav>
+
+      <div class="nav__actions">
+        <a href="#contact" class="btn btn--primary btn--sm nav__cta">Contact Me</a>
+        <button type="button" class="nav__toggle" id="nav-toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open navigation menu">
+          <svg class="icon" aria-hidden="true"><use href="#i-menu"></use></svg>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <a href="#features" class="mobile-menu__link">Features</a>
+      <a href="#city" class="mobile-menu__link">Living City</a>
+      <a href="#bots" class="mobile-menu__link">Meet the Bots</a>
+      <a href="#demo" class="mobile-menu__link">Demo Showcase</a>
+      <a href="#pricing" class="mobile-menu__link">Pricing</a>
+      <a href="#resources" class="mobile-menu__link">Resources</a>
+      <a href="#product" class="mobile-menu__link">Product Info</a>
+      <a href="#faq" class="mobile-menu__link">FAQ</a>
+      <a href="#contact" class="btn btn--primary mobile-menu__cta">Contact Me</a>
+    </div>
+  </header>
+  <div class="nav-backdrop" id="nav-backdrop" hidden></div>
+
+  <main id="main">
+
+    <!-- ============================================================ HERO -->
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <div class="hero__badges" data-reveal>
+            <span class="badge badge--live"><span class="dot dot--pulse"></span> v9.0 shipping now</span>
+            <span class="badge badge--preview">v9.3 preview · in development</span>
+          </div>
+
+          <h1 class="hero__title" id="hero-title" data-reveal>
+            Living AI Bot <span class="grad-text">World</span>
+          </h1>
+          <p class="hero__tagline" data-reveal>Your AI Team. Your Living City. Your Automation Studio.</p>
+          <p class="hero__lead" data-reveal>
+            A local-first workspace where you coordinate specialized AI workers, manage projects, produce videos, review work and control important approvals — inside a living pixel-art city that runs on your own PC.
+          </p>
+
+          <div class="hero__ctas" data-reveal>
+            <a href="#features" class="btn btn--primary btn--lg">
+              Explore Features <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+            </a>
+            <a href="#bots" class="btn btn--ghost btn--lg">Meet the Bots</a>
+            <a href="#pricing" class="btn btn--ghost btn--lg">View Pricing</a>
+            <a href="#contact" class="btn btn--ghost btn--lg">Contact Me</a>
+            <a href="#pricing" class="btn btn--buy btn--lg" title="See pricing and contact the creator — no online checkout">
+              <svg class="icon" aria-hidden="true"><use href="#i-bolt"></use></svg> Buy Now
+            </a>
+          </div>
+
+          <p class="hero__note" data-reveal>
+            <svg class="icon" aria-hidden="true"><use href="#i-lock"></use></svg>
+            No online checkout on this site — purchases are arranged directly with the creator. Your own AI provider is optional.
+          </p>
+
+          <dl class="hero__stats" data-reveal>
+            <div class="stat">
+              <dt class="stat__label">Bots in the v9.0 city</dt>
+              <dd class="stat__value"><span data-count="22">22</span><span class="stat__extra">+3 preview</span></dd>
+            </div>
+            <div class="stat">
+              <dt class="stat__label">Rooms in the living world</dt>
+              <dd class="stat__value"><span data-count="54">54</span></dd>
+            </div>
+            <div class="stat">
+              <dt class="stat__label">Skills in the v9.3 preview library</dt>
+              <dd class="stat__value"><span data-count="17">17</span></dd>
+            </div>
+            <div class="stat">
+              <dt class="stat__label">Owner in control of approvals</dt>
+              <dd class="stat__value"><span data-count="1">1</span></dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero__visual" data-reveal>
+          <div class="stage" role="img" aria-label="Illustrative animated preview: an isometric pixel-art office and plaza from Living AI Bot World with bot portraits, status chips and small robots walking along a lane.">
+            <div class="stage__bar" aria-hidden="true">
+              <span class="stage__dots"><i></i><i></i><i></i></span>
+              <span class="stage__title">living-ai-bot-world · City preview</span>
+              <span class="stage__tag">Illustrative</span>
+            </div>
+            <div class="stage__view" aria-hidden="true">
+              <img src="assets/images/hero-city.webp" width="1600" height="899" alt="" fetchpriority="high" decoding="async">
+              <div class="stage__shade"></div>
+              <div class="float-chip float-chip--a">
+                <img src="assets/bots/team_coordinator.png" width="28" height="28" alt="">
+                <span><b>Team Coordinator</b><em>Planning tasks…</em></span>
+              </div>
+              <div class="float-chip float-chip--b">
+                <img src="assets/bots/quality.png" width="28" height="28" alt="">
+                <span><b>Quality Bot</b><em>Checking frames…</em></span>
+              </div>
+              <div class="float-chip float-chip--c">
+                <img src="assets/bots/editor.png" width="28" height="28" alt="">
+                <span><b>Editor Bot</b><em>Preview ready</em></span>
+              </div>
+            </div>
+            <div class="stage__lane" aria-hidden="true">
+              <span class="lane__glow"></span>
+              <span class="walker" style="--img:url('assets/images/walk-team_coordinator.png'); --dur:34s; --delay:-2s;"></span>
+              <span class="walker" style="--img:url('assets/images/walk-editor.png'); --dur:27s; --delay:-13s;"></span>
+              <span class="walker" style="--img:url('assets/images/walk-quality.png'); --dur:31s; --delay:-22s;"></span>
+              <span class="walker" style="--img:url('assets/images/walk-caption.png'); --dur:38s; --delay:-30s;"></span>
+              <span class="walker" style="--img:url('assets/images/walk-motion.png'); --dur:29s; --delay:-18s;"></span>
+              <span class="walker" style="--img:url('assets/images/walk-voice.png'); --dur:36s; --delay:-8s;"></span>
+            </div>
+            <div class="stage__foot" aria-hidden="true">
+              <span class="dot dot--live"></span>
+              Animated preview from real product artwork — live statuses appear inside the app.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================ ABOUT / WORKFLOW -->
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <span class="eyebrow"><svg class="icon" aria-hidden="true"><use href="#i-users"></use></svg> How it works</span>
+          <h2 id="about-title">From one prompt to a finished project — <span class="grad-text">with you in control.</span></h2>
+          <p class="lead">Living AI Bot World works like a small studio. You bring the request; the Personal AI Assistant and Team Coordinator turn it into tasks, specialized bots do the work, Quality Bot checks it and nothing important happens without your approval.</p>
+        </header>
+
+        <ol class="steps">
+          <li class="step" data-reveal style="--accent:#22d3ee">
+            <span class="step__num">01</span>
+            <span class="step__icon"><svg class="icon" aria-hidden="true"><use href="#i-chat"></use></svg></span>
+            <h3>You send a prompt</h3>
+            <p>Type a request in the Personal Assistant chat or open a panel and start a project yourself.</p>
+            <span class="mini mini--live">In v9.0</span>
+          </li>
+          <li class="step" data-reveal style="--accent:#3b82f6; --d:.05s">
+            <span class="step__num">02</span>
+            <span class="step__icon"><svg class="icon" aria-hidden="true"><use href="#i-sparkles"></use></svg></span>
+            <h3>The Assistant understands</h3>
+            <p>Supported requests are handled by the built-in local rule-based planner. Connect your own AI provider for open-ended conversation.</p>
+            <span class="mini mini--dep">Provider-dependent</span>
+          </li>
+          <li class="step" data-reveal style="--accent:#8b5cf6; --d:.1s">
+            <span class="step__num">03</span>
+            <span class="step__icon"><svg class="icon" aria-hidden="true"><use href="#i-grid"></use></svg></span>
+            <h3>Team Coordinator divides the project</h3>
+            <p>The Team Coordinator Bot splits the request into small single-owner tasks and tracks them on the Team Board.</p>
+            <span class="mini mini--live">In v9.0</span>
+          </li>
+          <li class="step" data-reveal style="--accent:#f472b6; --d:.15s">
+            <span class="step__num">04</span>
+            <span class="step__icon"><svg class="icon" aria-hidden="true"><use href="#i-users"></use></svg></span>
+            <h3>Specialized bots work independently</h3>
+            <p>Each bot has its own role, room and skills. In v9.0, 22 bots populate the city; the v9.3 preview adds dedicated worker threads.</p>
+            <span class="mini mini--live">22 bots in v9.0</span>
+          </li>
+          <li class="step" data-reveal style="--accent:#fbbf24; --d:.2s">
+            <span class="step__num">05</span>
+            <span class="step__icon"><svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></span>
+            <h3>Bots pass work to the next worker</h3>
+            <p>Finished steps move down the pipeline with status tracking; automatic per-bot handoffs are being built in the v9.3 preview.</p>
+            <span class="mini mini--prev">Handoffs: v9.3 preview</span>
+          </li>
+          <li class="step" data-reveal style="--accent:#34d399; --d:.25s">
+            <span class="step__num">06</span>
+            <span class="step__icon"><svg class="icon" aria-hidden="true"><use href="#i-shield"></use></svg></span>
+            <h3>Quality Bot checks the results</h3>
+            <p>Real local checks: technical specs, loudness, black frames, silence, caption timing and contact sheets with human sign-off.</p>
+            <span class="mini mini--live">In v9.0</span>
+          </li>
+          <li class="step" data-reveal style="--accent:#fb7185; --d:.3s">
+            <span class="step__num">07</span>
+            <span class="step__icon"><svg class="icon" aria-hidden="true"><use href="#i-lock"></use></svg></span>
+            <h3>You review important actions</h3>
+            <p>Publishing, code changes, spending, staffing and skills wait in the Human Approval Center. Bots cannot approve.</p>
+            <span class="mini mini--live">In v9.0</span>
+          </li>
+          <li class="step" data-reveal style="--accent:#22d3ee; --d:.35s">
+            <span class="step__num">08</span>
+            <span class="step__icon"><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg></span>
+            <h3>The final project is delivered</h3>
+            <p>Rendered MP4 files, captions, covers, reports and publishing packets land in your workspace, ready to download or hand off.</p>
+            <span class="mini mini--live">In v9.0</span>
+          </li>
+        </ol>
+
+        <div class="callout callout--info" data-reveal>
+          <svg class="icon" aria-hidden="true"><use href="#i-info"></use></svg>
+          <p><strong>Actual capabilities depend on the connected tools and AI providers.</strong> No AI provider ships with the product — without one, the Assistant uses its clearly labelled local rule-based planner and drafts start from editable templates. Video rendering, voice previews and quality checks use tools installed on your PC (FFmpeg, Pillow, Windows SAPI). Features marked <span class="mini mini--prev">v9.3 preview</span> are in development and are not part of the v9.0 release.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================ FEATURES -->
+    <section class="section features" id="features" aria-labelledby="features-title">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <span class="eyebrow"><svg class="icon" aria-hidden="true"><use href="#i-sparkles"></use></svg> Features</span>
+          <h2 id="features-title">Everything you need to run your own <span class="grad-text">AI studio</span></h2>
+          <p class="lead">Every feature below is labelled honestly: what ships in v9.0 today, what depends on your own providers, what is being built for the v9.3 preview, and what does not exist yet.</p>
+        </header>
+
+        <div class="legend" data-reveal aria-label="Feature status legend">
+          <span class="legend__item"><span class="mark mark--ok"><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg></span> Available in v9.0</span>
+          <span class="legend__item"><span class="mark mark--part"><svg class="icon" aria-hidden="true"><use href="#i-half"></use></svg></span> Partial or configuration-dependent</span>
+          <span class="legend__item"><span class="mark mark--prev"><svg class="icon" aria-hidden="true"><use href="#i-half"></use></svg></span> v9.3 preview — in development</span>
+          <span class="legend__item"><span class="mark mark--no"><svg class="icon" aria-hidden="true"><use href="#i-cross"></use></svg></span> Not built yet</span>
+        </div>
+
+        <div class="features-grid">
+
+          <!-- 1 Personal AI Assistant -->
+          <article class="feature-card" style="--accent:#22d3ee" data-reveal>
+            <div class="feature-card__head">
+              <span class="feature-card__icon"><svg class="icon" aria-hidden="true"><use href="#i-chat"></use></svg></span>
+              <span class="badges"><span class="badge badge--live">In v9.0</span><span class="badge badge--partial">Config-dependent</span></span>
+            </div>
+            <h3>Personal AI Assistant</h3>
+            <p class="feature-card__text">A chat panel for your whole workspace: ask for progress, create a promo video project or organize the team board. It works out of the box with a clearly labelled local rule-based planner; connect your own AI provider for open-ended conversation.</p>
+            <ul class="check-list">
+              <li><span class="mark mark--ok"><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg></span><span><b>Chat that does real work</b> — jobs with progress and cancel, quick requests, and message actions that open panels and approvals. <span class="mini mini--live">In v9.0</span></span></li>
+              <li><span class="mark mark--ok"><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg></span><span><b>Task planning &amp; bot coordination</b> — supported requests create real Team Coordinator requests and Video Studio projects. <span class="mini mini--live">In v9.0</span></span></li>
+              <li><span class="mark mark--ok"><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg></span><span><b>Chat history &amp; live workspace context</b> — conversations are kept locally and answers use your current workspace state. <span class="mini mini--live">In v9.0</span></span></li>
+              <li><span class="mark mark--part"><svg class="icon" aria-hidden="true"><use href="#i-half"></use></svg></span><span><b>Natural conversation</b> — OpenAI, Anthropic, Gemini, Ollama or an OpenAI-compatible endpoint, connected with your own key. <span class="mini mini--dep">Needs your provider</span></span></li>
+              <li><span class="mark mark--part"><svg class="icon" aria-hidden="true"><use href="#i-half"></use></svg></span><span><b>English, Tagalog &amp; Taglish</b> — Tagalog and Taglish requests, replies and captions work with a connected provider; the interface itself is English in v9.0. <span class="mini mini--dep">Language</span></span></li>
+              <li><span class="mark mark--no"><svg class="icon" aria-hidden="true"><use href="#i-cross"></use></svg></span><span><b>File attachments</b> — not available in v9.0; planned for a later update. <span class="mini mini--none">Not built yet</span></span></li>
+            </ul>
+          </article>
+
+          <!-- 2 Independent AI Workers -->
+          <article class="feature-card" style="--accent:#8b5cf6" data-reveal>
+            <div class="feature-card__head">
+              <span class="feature-card__icon"><svg class="icon" aria-hidden="true"><use href="#i-users"></use></svg></span>
+              <span class="badges"><span class="badge badge--live">Core in v9.0</span><span class="badge badge--preview">Upgrade in v9.3 preview</span></span>
+            </div>
+            <h3>Independent AI Workers</h3>
+            <p class="feature-card__text">v9.0 already gives every bot a name, role, room and profile, and the Team Coordinator splits work between them. The v9.3 preview upgrades them into independent workers with their own threads, memory and handoffs.</p>
+            <ul class="check-list">
+              <li><span class="mark mark--ok"><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg></span><span><b>Individual roles &amp; profiles</b> — 22 canonical bots, each with a job, a workstation and a clickable profile panel. <span class="mini mini--live">In v9.0</span></span></li>
+              <li><span class="mark mark--ok"><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg></span><span><b>Task assignments &amp; progress tracking</b> — the Team Coordinator assigns by capability and runs up to 4 independent tasks in parallel. <span class="mini mini--live">In v9.0</span></span></li>
+              <li><span class="mark mark--prev"><svg class="icon" aria-hidden="true"><use href="#i-half"></use></svg></span><span><b>Separate conversations &amp; per-bot memory</b> — every bot gets its own thread and memory instead of one shared chat. <span class="mini mini--prev">v9.3 preview</span></span></li>
+              <li><span class="mark mark--prev"><svg class="icon" aria-hidden="true"><use href="#i-half"></use></svg></span><span><b>Automatic project handoffs</b> — dependency-aware video workflow where workers pass finished steps to the next worker. <span class="mini mini--prev">v9.3 preview</span></span></li>
+              <li><span class="mark mark--prev"><svg class="icon" aria-hidden="true"><use href="#i-half"></use></svg></span><span><b>Individual bot history</b> — per-worker activity and performance records. <span class="mini mini--prev">v9.3 preview</span></span></li>
+            </ul>
+          </article>
+
+          <!-- 3 Living AI City -->
+          <article class="feature-card" style="--accent:#4b8cff" data-reveal>
+            <div class="feature-card__head">
+              <span class="feature-card__icon"><svg class="icon" aria-hidden="true"><use href="#i-city"></use></svg></span>
+              <span class="badges"><span class="badge badge--live">In v9.0</span></span>
+            </div>
+            <h3>Living AI City</h3>
+            <p class="feature-card__text">A full-screen isometric world that makes your automation visible: bots walk between offices, studios, cafés and parks while a server-authoritative engine keeps every open tab in sync.</p>
+            <ul class="check-list">
+              <li><span class="mark mark--ok"><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg></span><span><b>Isometric HQ + city</b> — 54 rooms across offices, High Street shops, homes and recreation, with a 2× HD map plate and tiled plaza overlay. <span class="mini mini--live">In v9.0</span></span></li>
+              <li><span class="mark mark--ok"><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg></span><span><b>22 walking bots</b> — rising to 25 with the v9.3 preview roster, each with animated pixel-art sprites. <span class="mini mini--live">In v9.0</span></span></li>
+              <li><span class="mark mark--ok"><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg></span><span><b>Real work moves the world</b> — a real team task sends its bot to its desk: monitor and office light switch on, the work order shows for the task's duration, then the desk is released. <span class="mini mini--live">In v9.0</span></span></li>
+              <li><span class="mark mark--ok"><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg></span><span><b>Interactive profiles</b> — click bots, rooms, playground equipment and machines for live status panels. <span class="mini mini--live">In v9.0</span></span></li>
+              <li><span class="mark mark--ok"><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg></span><span><b>Clearly labelled simulation</b> — café chats, lounge life, playground games and fictional credits are marked as simulated so they are never mistaken for real work. <span class="mini mini--live">Labelled</span></span></li>
+            </ul>
+          </article>
+
+          <!-- 4 Video Automation Studio -->
+          <article class="feature-card feature-card--wide" style="--accent:#f472b6" data-reveal>
+            <div class="feature-card__head">
+              <span class="feature-card__icon"><svg class="icon" aria-hidden="true"><use href="#i-film"></use></svg></span>
+              <span class="badges"><span class="badge badge--live">In v9.0</span><span class="badge badge--partial">Honest limits</span></span>
+            </div>
+            <h3>Video Automation Studio</h3>
+            <p class="feature-card__text">Plan, generate and render videos without leaving the browser. Create a project, edit scenes, generate a storyboard, subtitles, voiceover and music, then render a real MP4 locally with FFmpeg. It is a real production tool, not an AI video generator — and it says so in the app.</p>
+            <ul class="check-list check-list--2col">
+              <li><span class="mark mark--ok"><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg></span><span><b>Projects &amp; 11-stage workflow</b> — create, edit and delete projects; stages are derived from real files on disk. <span class="mini mini--live">In v9.0</span></span></li>
+              <li><span class="mark mark--ok"><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg></span><span><b>Script, scenes &amp; captions</b> — edit scene narration and captions with revision tracking. <span class="mini mini--live">In v9.0</span></span></li>
+              <li><span class="mark mark--ok"><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg></span><span><b>Generate assets</b> — storyboard, subtitles, voiceover, procedural music and scene art, replaceable from a library or your own uploaded images (PNG/JPG/WEBP, up to 9 MB). <span class="mini mini--live">In v9.0</span></span></li>
+              <li><span class="mark mark--ok"><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg></span><span><b>Real local renders</b> — FFmpeg H.264/AAC previews and final MP4s with QA checks and downloads; a 1280×720 24 fps final was rendered and verified in QA. <span class="mini mini--live">In v9.0</span></span></li>
+              <li><span class="mark mark--part"><svg class="icon" aria-hidden="true"><use href="#i-half"></use></svg></span><span><b>AI-written scripts &amp; art</b> — scripts start from editable templates and scene art is procedural Pillow illustration; AI drafting needs your connected provider. <span class="mini mini--dep">Config-dependent</span></span></li>
+              <li><span class="mark mark--no"><svg class="icon" aria-hidden="true"><use href="#i-cross"></use></svg></span><span><b>AI video generation or footage upload / trimming</b> — not built yet. Image uploads only. <span class="mini mini--none">Not built yet</span></span></li>
+            </ul>
+          </article>
+
+          <!-- 5 Voice Lab & Voiceover Director -->
+          <article class="feature-card" style="--accent:#38bdf8" data-reveal>
+            <div class="feature-card__head">
+              <span class="feature-card__icon"><svg class="icon" aria-hidden="true"><use href="#i-mic"></use></svg></span>
+              <span class="badges"><span class="badge badge--live">In v9.0</span><span class="badge badge--preview">Bot in v9.3 preview</span></span>
+            </div>
+            <h3>Voice Lab &amp; Voiceover Director</h3>
+            <p class="feature-card__text">Preview real narration using voices already installed on your Windows PC, shape delivery with simple presets and compare takes side by side. The dedicated Voiceover Director Bot worker arrives in the v9.3 preview.</p>
+            <ul class="check-list">
+              <li><span class="mark mark--ok"><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg></span><span><b>Real local voices</b> — Windows SAPI previews (WAV); the tested PC had Microsoft David and Zira (English, en-US). <span class="mini mini--live">In v9.0</span></span></li>
+              <li><span class="mark mark--ok"><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg></span><span><b>Control &amp; compare</b> — rate −10…+10, four style presets, 600-character limit and cached takes kept for comparison. <span class="mini mini--live">In v9.0</span></span></li>
+              <li><span class="mark mark--part"><svg class="icon" aria-hidden="true"><use href="#i-half"></use></svg></span><span><b>Tagalog voiceover</b> — needs a Filipino SAPI voice installed on the PC; it was not available on the tested machine and the app says so plainly. <span class="mini mini--dep">Needs local voice</span></span></li>
+              <li><span class="mark mark--prev"><svg class="icon" aria-hidden="true"><use href="#i-half"></use></svg></span><span><b>Voiceover Director Bot worker &amp; walker</b> — selects voices and shapes delivery as a city bot. <span class="mini mini--prev">v9.3 preview</span></span></li>
+            </ul>
+          </article>
+
+          <!-- 6 Motion Graphics & Skills Library -->
+          <article class="feature-card" style="--accent:#f472b6" data-reveal>
+            <div class="feature-card__head">
+              <span class="feature-card__icon"><svg class="icon" aria-hidden="true"><use href="#i-sparkles"></use></svg></span>
+              <span class="badges"><span class="badge badge--preview">v9.3 preview · in development</span></span>
+            </div>
+            <h3>Motion Graphics &amp; Skills Library</h3>
+            <p class="feature-card__text">The v9.3 preview adds a Motion Graphics Bot and a licence-tracked Skills Library. Each skill keeps its source and licence, needs owner approval and is only marked usable when the required local software exists.</p>
+            <ul class="check-list">
+              <li><span class="mark mark--prev"><svg class="icon" aria-hidden="true"><use href="#i-half"></use></svg></span><span><b>Motion Graphics Bot</b> — animated titles, lower thirds, transitions, charts and vertical motion graphics with eased timing. <span class="mini mini--prev">v9.3 preview</span></span></li>
+              <li><span class="mark mark--prev"><svg class="icon" aria-hidden="true"><use href="#i-half"></use></svg></span><span><b>Local motion ports</b> — charts, titles and infographics rendered with Pillow + FFmpeg; upstream Remotion / React components are not installed. <span class="mini mini--prev">v9.3 preview</span></span></li>
+              <li><span class="mark mark--prev"><svg class="icon" aria-hidden="true"><use href="#i-half"></use></svg></span><span><b>Skills Library &amp; Learning Center</b> — 17-skill catalogue from public repos with licence notices kept (MIT, Apache-2.0); owner proposes → approves in the Approval Center → enables → assigns to bots. <span class="mini mini--prev">v9.3 preview</span></span></li>
+              <li><span class="mark mark--prev"><svg class="icon" aria-hidden="true"><use href="#i-half"></use></svg></span><span><b>Terse reply styles</b> — optional “Caveman” and “Ultracave” guidance (Apache-2.0) for compact bot and assistant messages that keep every fact, path and number. <span class="mini mini--prev">v9.3 preview</span></span></li>
+              <li><span class="mark mark--no"><svg class="icon" aria-hidden="true"><use href="#i-cross"></use></svg></span><span><b>Remotion video, GenMedia cloud skills, stick-figure harness</b> — need extra software or paid API keys that are not installed or connected. <span class="mini mini--none">Unavailable</span></span></li>
+            </ul>
+          </article>
+
+          <!-- 7 World Coder Bot -->
+          <article class="feature-card" style="--accent:#38e1ff" data-reveal>
+            <div class="feature-card__head">
+              <span class="feature-card__icon"><svg class="icon" aria-hidden="true"><use href="#i-code"></use></svg></span>
+              <span class="badges"><span class="badge badge--live">In v9.0</span></span>
+            </div>
+            <h3>World Coder Bot</h3>
+            <p class="feature-card__text">An in-app developer that turns improvement ideas and bugs into a development queue with real local checks and owner review for major changes.</p>
+            <ul class="check-list">
+              <li><span class="mark mark--ok"><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg></span><span><b>Improvement proposals</b> — bug reports and feature ideas enter the development queue with a written change request. <span class="mini mini--live">In v9.0</span></span></li>
+              <li><span class="mark mark--ok"><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg></span><span><b>Real local checks</b> — test and check runs happen on your own machine. <span class="mini mini--live">In v9.0</span></span></li>
+              <li><span class="mark mark--part"><svg class="icon" aria-hidden="true"><use href="#i-half"></use></svg></span><span><b>Authorized code changes &amp; development history</b> — local dev cycle with approval gates; without a connected AI provider, drafted changes start as templates. <span class="mini mini--dep">Config-dependent</span></span></li>
+              <li><span class="mark mark--ok"><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg></span><span><b>Human review for major changes</b> — deploys and rollbacks wait for owner approval. <span class="mini mini--live">In v9.0</span></span></li>
+            </ul>
+          </article>
+
+          <!-- 8 Skill Scout Bot -->
+          <article class="feature-card" style="--accent:#a3e635" data-reveal>
+            <div class="feature-card__head">
+              <span class="feature-card__icon"><svg class="icon" aria-hidden="true"><use href="#i-search"></use></svg></span>
+              <span class="badges"><span class="badge badge--live">Discovery in v9.0</span><span class="badge badge--preview">Library in v9.3 preview</span></span>
+            </div>
+            <h3>Skill Scout Bot</h3>
+            <p class="feature-card__text">Scans public skill sources, reads repositories and licences, and recommends useful tools with source links. It never installs anything by itself.</p>
+            <ul class="check-list">
+              <li><span class="mark mark--ok"><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg></span><span><b>Discovery with sources</b> — collects public tools and skills, checks GitHub repositories and keeps the source links attached. <span class="mini mini--live">In v9.0</span></span></li>
+              <li><span class="mark mark--ok"><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg></span><span><b>Requirements &amp; licences</b> — compares what a skill needs and the licence it is published under. <span class="mini mini--live">In v9.0</span></span></li>
+              <li><span class="mark mark--ok"><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg></span><span><b>Recommendation, never auto-install</b> — a recommendation becomes an approval request before anything is added. <span class="mini mini--live">In v9.0</span></span></li>
+              <li><span class="mark mark--prev"><svg class="icon" aria-hidden="true"><use href="#i-half"></use></svg></span><span><b>Searchable Skills Library &amp; Learning Center</b> — skill cards, demo checks, lessons and hook library. <span class="mini mini--prev">v9.3 preview</span></span></li>
+            </ul>
+          </article>
+
+          <!-- 9 Human Approval Center -->
+          <article class="feature-card" style="--accent:#34d399" data-reveal>
+            <div class="feature-card__head">
+              <span class="feature-card__icon"><svg class="icon" aria-hidden="true"><use href="#i-shield"></use></svg></span>
+              <span class="badges"><span class="badge badge--live">In v9.0</span></span>
+            </div>
+            <h3>Human Approval Center</h3>
+            <p class="feature-card__text">You stay the owner. Important decisions arrive in one queue with previews and history, and nothing moves until you decide.</p>
+            <ul class="check-list">
+              <li><span class="mark mark--ok"><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg></span><span><b>One queue for pending decisions</b> — approvals, plus the Attention Center for missing information, blocked or failed items and setup gaps. <span class="mini mini--live">In v9.0</span></span></li>
+              <li><span class="mark mark--ok"><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg></span><span><b>Approve or reject with an audit trail</b> — decisions are written to a local audit log and only the owner can decide. <span class="mini mini--live">In v9.0</span></span></li>
+              <li><span class="mark mark--ok"><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg></span><span><b>Version-bound decisions</b> — approvals are tied to deliverable snapshots and voided automatically if the files change afterwards. <span class="mini mini--live">In v9.0</span></span></li>
+              <li><span class="mark mark--ok"><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg></span><span><b>Covers everything important</b> — publishing requests, team proposals, city expansions, staffing, skills and deploys. <span class="mini mini--live">In v9.0</span></span></li>
+            </ul>
+          </article>
+
+          <!-- 10 Admin Console -->
+          <article class="feature-card" style="--accent:#fbbf24" data-reveal>
+            <div class="feature-card__head">
+              <span class="feature-card__icon"><svg class="icon" aria-hidden="true"><use href="#i-grid"></use></svg></span>
+              <span class="badges"><span class="badge badge--live">In v9.0</span><span class="badge badge--none">Read-only</span></span>
+            </div>
+            <h3>Admin &amp; Ops Console</h3>
+            <p class="feature-card__text">A straight answer to “what is actually running?”. The console reports real state and lists launch gaps plainly instead of pretending missing features exist.</p>
+            <ul class="check-list">
+              <li><span class="mark mark--ok"><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg></span><span><b>Release &amp; system status</b> — version, real counts (bots, rooms, approvals, projects, queue, dev), worker and provider availability, failed tasks. <span class="mini mini--live">In v9.0</span></span></li>
+              <li><span class="mark mark--ok"><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg></span><span><b>Launch gaps stated plainly</b> — the console lists what does not exist yet and keeps commercial placeholders clearly marked. <span class="mini mini--live">In v9.0</span></span></li>
+              <li><span class="mark mark--no"><svg class="icon" aria-hidden="true"><use href="#i-cross"></use></svg></span><span><b>Customer management, invite codes, account management</b> — not implemented; shown in the app as labelled placeholders. <span class="mini mini--none">Not built</span></span></li>
+              <li><span class="mark mark--no"><svg class="icon" aria-hidden="true"><use href="#i-cross"></use></svg></span><span><b>Usage billing</b> — no metering or billing system exists. <span class="mini mini--none">Not built</span></span></li>
+            </ul>
+          </article>
+
+          <!-- 11 Performance & Learning -->
+          <article class="feature-card" style="--accent:#b07cff" data-reveal>
+            <div class="feature-card__head">
+              <span class="feature-card__icon"><svg class="icon" aria-hidden="true"><use href="#i-chart"></use></svg></span>
+              <span class="badges"><span class="badge badge--live">In v9.0</span><span class="badge badge--partial">Data-dependent</span></span>
+            </div>
+            <h3>Performance &amp; Learning</h3>
+            <p class="feature-card__text">Improvement comes from evidence, not hype. The Learning Bot reviews real outcomes with small-sample honesty, and performance settings show the real frame rate you are getting.</p>
+            <ul class="check-list">
+              <li><span class="mark mark--ok"><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg></span><span><b>Learning reviews</b> — weekly reviews from verified observations with small-sample caveats and next-test suggestions. <span class="mini mini--live">In v9.0</span></span></li>
+              <li><span class="mark mark--ok"><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg></span><span><b>Quality &amp; activity history</b> — quality reports, approval history, task results and daily reviews. <span class="mini mini--live">In v9.0</span></span></li>
+              <li><span class="mark mark--ok"><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg></span><span><b>Performance presets</b> — Auto, Performance, Balanced and High quality, with measured FPS (60 FPS at 1440×900 measured in headless Chrome on Auto). <span class="mini mini--live">In v9.0</span></span></li>
+              <li><span class="mark mark--part"><svg class="icon" aria-hidden="true"><use href="#i-half"></use></svg></span><span><b>Video performance data</b> — only from real numbers you supply; no YouTube or TikTok analytics API is connected. <span class="mini mini--dep">Owner-supplied data</span></span></li>
+              <li><span class="mark mark--prev"><svg class="icon" aria-hidden="true"><use href="#i-half"></use></svg></span><span><b>Hook library &amp; expanded lessons</b> — in development. <span class="mini mini--prev">v9.3 preview</span></span></li>
+            </ul>
+          </article>
+
+          <!-- 12 Mobile Experience -->
+          <article class="feature-card" style="--accent:#38bdf8" data-reveal>
+            <div class="feature-card__head">
+              <span class="feature-card__icon"><svg class="icon" aria-hidden="true"><use href="#i-phone"></use></svg></span>
+              <span class="badges"><span class="badge badge--partial">Browser-only in v9.0</span></span>
+            </div>
+            <h3>Mobile Experience</h3>
+            <p class="feature-card__text">The interface adapts to phones and tablets, so you can check the city, approve a request or send the Assistant a task from the couch — while your PC is on and reachable.</p>
+            <ul class="check-list">
+              <li><span class="mark mark--ok"><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg></span><span><b>Responsive browser UI</b> — QA-tested from 390×844 phones up to 1440×900 desktops with zero horizontal overflow and 44 px touch targets. <span class="mini mini--live">In v9.0</span></span></li>
+              <li><span class="mark mark--ok"><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg></span><span><b>Private phone access</b> — Android, iPhone and tablet browsers on the same private Tailscale tailnet after owner login, with session and CSRF protection. <span class="mini mini--live">In v9.0</span></span></li>
+              <li><span class="mark mark--no"><svg class="icon" aria-hidden="true"><use href="#i-cross"></use></svg></span><span><b>Installable Android, iOS or Windows apps</b> — no app packages exist yet. <span class="mini mini--none">Not built</span></span></li>
+              <li><span class="mark mark--no"><svg class="icon" aria-hidden="true"><use href="#i-cross"></use></svg></span><span><b>Public cloud hosting / 24-7 operation</b> — not deployed; if the PC sleeps or shuts down, the HQ stops. <span class="mini mini--none">Not built</span></span></li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="callout callout--warn" data-reveal>
+          <svg class="icon" aria-hidden="true"><use href="#i-shield"></use></svg>
+          <p><strong>Also shipped in v9.0, not hidden:</strong> the Content-Bot pipeline (6 quality-gated stages with daily caps, approval-gated publishing packets, manual YouTube Shorts upload and verified-only analytics checkpoints) is included. Automatic uploads, cloud hosting, customer accounts and payments are <em>not</em> built — and this page never pretends otherwise.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================ LIVING CITY -->
+    <section class="section city" id="city" aria-labelledby="city-title">
+      <div class="container">
+        <header class="section-head section-head--center" data-reveal>
+          <span class="eyebrow"><svg class="icon" aria-hidden="true"><use href="#i-city"></use></svg> The Living City</span>
+          <h2 id="city-title">A whole pixel-art world <span class="grad-text">behind your work</span></h2>
+          <p class="lead">Offices and studios in the HQ tower, a high street of shops and cafés, a residential district and a recreation park — the city is the interface, not a separate game.</p>
+        </header>
+
+        <figure class="city-frame" data-reveal>
+          <div class="city-frame__bar">
+            <span class="stage__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span class="stage__title">City rooms — Warm Bytes Coffee, Pixel Arcade, City Park, Fountain Plaza &amp; more</span>
+          </div>
+          <button type="button" class="city-frame__media" id="open-map" aria-label="Open the full city map artwork in a larger view">
+            <img src="assets/images/city-rooms.webp" width="1600" height="809" loading="lazy" decoding="async" alt="Pixel-art isometric city rooms including Warm Bytes Coffee, Corner Convenience, Page and Pixel Bookshop, Circuit Electronics, Pixel and Palette Art Supplies, Butterybee Bakery, Little Market Hall, City Park, Pixel Arcade, a basketball court, a picnic garden, a shared living house and a swimming pool.">
+            <span class="city-frame__zoom"><svg class="icon" aria-hidden="true"><use href="#i-search"></use></svg> View full city map</span>
+          </button>
+          <figcaption>
+            City room artwork from the local build. Real work status moves the bots in the HQ; room ambience, playground games and city chatter are simulated and labelled in the app.
+          </figcaption>
+        </figure>
+
+        <div class="city-facts">
+          <article class="mini-card" data-reveal>
+            <span class="mini-card__icon" style="--accent:#34d399"><svg class="icon" aria-hidden="true"><use href="#i-bolt"></use></svg></span>
+            <h3>Real work moves bots</h3>
+            <p>A real Team Coordinator task creates a work order: the bot walks to its desk, the monitor and office light turn on, and the desk is only released when the task is done.</p>
+          </article>
+          <article class="mini-card" data-reveal>
+            <span class="mini-card__icon" style="--accent:#fbbf24"><svg class="icon" aria-hidden="true"><use href="#i-info"></use></svg></span>
+            <h3>Simulation is labelled</h3>
+            <p>Café chats, lounge life, playground games and fictional credits are marked as simulated in the app. They keep the city alive — they are never shown as real work or real money.</p>
+          </article>
+          <article class="mini-card" data-reveal>
+            <span class="mini-card__icon" style="--accent:#22d3ee"><svg class="icon" aria-hidden="true"><use href="#i-globe"></use></svg></span>
+            <h3>One shared world</h3>
+            <p>A server-authoritative world engine streams the same city to every open tab, so your desktop and phone show the same bots in the same places.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================ MEET THE BOTS -->
+    <section class="section bots" id="bots" aria-labelledby="bots-title">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <span class="eyebrow"><svg class="icon" aria-hidden="true"><use href="#i-users"></use></svg> Meet the Bots</span>
+          <h2 id="bots-title">Your AI team, <span class="grad-text">one pixel at a time</span></h2>
+          <p class="lead">Every card is a real role from the project. <strong>22 bots</strong> ship in the v9.0 city, <strong>3 new specialists</strong> are in development for the v9.3 preview, and the <strong>Personal AI Assistant</strong> is the workspace interface. Tap any card for details, skills and an example task.</p>
+        </header>
+
+        <div class="bots-toolbar" data-reveal>
+          <div class="filter-chips" id="bot-filters" role="group" aria-label="Filter bots"></div>
+          <label class="search-box" for="bot-search">
+            <svg class="icon" aria-hidden="true"><use href="#i-search"></use></svg>
+            <input type="search" id="bot-search" placeholder="Search name, role or skill…" autocomplete="off" aria-label="Search bots">
+          </label>
+        </div>
+
+        <p class="result-count" id="bots-count" aria-live="polite"></p>
+        <div class="bots-grid" id="bots-grid"></div>
+        <p class="empty-state" id="bots-empty" hidden>No bots match your search. Try another word or choose “All”.</p>
+
+        <div class="callout callout--info callout--compact" data-reveal>
+          <svg class="icon" aria-hidden="true"><use href="#i-info"></use></svg>
+          <p><strong>How to read availability:</strong> <span class="badge badge--live">In v9.0</span> roles are part of the shipping release. <span class="badge badge--preview">v9.3 preview</span> roles are in development and not in the v9.0 build. City-life bots (Barista, Plaza Host, Community, Play Pal, Lounge Buddy) are simulated residents — their activities are fiction and labelled as such.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================ DEMO SHOWCASE -->
+    <section class="section demo" id="demo" aria-labelledby="demo-title">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <span class="eyebrow"><svg class="icon" aria-hidden="true"><use href="#i-play"></use></svg> Product Demo</span>
+          <h2 id="demo-title">Real screenshots from the <span class="grad-text">working build</span></h2>
+          <p class="lead">No mockups of imaginary customers, no invented numbers. These are QA screenshots captured from the local Living AI Bot World build. Select any card to open it larger.</p>
+        </header>
+
+        <div class="filter-chips demo-filters" id="demo-filters" role="group" aria-label="Filter demo screenshots" data-reveal></div>
+        <div class="demo-grid" id="demo-grid"></div>
+        <p class="empty-state" id="demo-empty" hidden>No previews in this category yet.</p>
+
+        <p class="fine-note" data-reveal>
+          <svg class="icon" aria-hidden="true"><use href="#i-info"></use></svg>
+          Screenshots show the v9.0 local build (plus one Team Board capture from the earlier Team Coordinator build, labelled on its card). Per-bot conversation threads and the Skills Library are still in development for v9.3 and are not pictured, because no such screens exist yet.
+        </p>
+      </div>
+    </section>
+
+    <!-- ============================================================ PRICING -->
+    <section class="section pricing" id="pricing" aria-labelledby="pricing-title">
+      <div class="container">
+        <header class="section-head section-head--center" data-reveal>
+          <span class="eyebrow"><svg class="icon" aria-hidden="true"><use href="#i-bolt"></use></svg> <span id="pricing-eyebrow">Pricing</span></span>
+          <h2 id="pricing-title"><span id="pricing-heading">One product. Direct from the creator.</span></h2>
+          <p class="lead" id="pricing-lead">Living AI Bot World is sold directly by its creator. Ask for the current price, payment methods and access details — nothing is charged on this website.</p>
+        </header>
+
+        <div class="pricing-grid">
+          <article class="price-card" data-reveal aria-labelledby="price-product">
+            <div class="price-card__glow" aria-hidden="true"></div>
+            <div class="price-card__top">
+              <span class="badge badge--live"><span class="dot dot--pulse"></span> Available for direct purchase</span>
+              <span class="price-card__version">v9.0 · local single-owner release</span>
+            </div>
+            <h3 class="price-card__product" id="price-product" data-pricing-product>Living AI Bot World</h3>
+            <p class="price-card__price">
+              <span class="price-amount" data-price>₱1,367</span>
+              <span class="price-note" data-price-note hidden></span>
+            </p>
+            <p class="price-card__sub">by Stickman Productions · created by Jhon Marson D. Simbulas</p>
+
+            <ul class="price-includes" id="price-includes"></ul>
+
+            <div class="price-card__cta">
+              <a href="#contact" class="btn btn--primary btn--lg btn--block" id="pricing-cta" data-prefill="pricing">
+                <span data-pricing-cta>Contact Me for Payment</span> <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+              </a>
+              <div class="price-card__alt" id="pricing-alt"></div>
+            </div>
+            <p class="price-card__fine" id="pricing-fine">This website has no online checkout and never collects payment details. Price, payment methods and access are confirmed directly by the creator.</p>
+          </article>
+
+          <div class="pricing-side">
+            <article class="side-card" data-reveal>
+              <h3><svg class="icon" aria-hidden="true"><use href="#i-chat"></use></svg> Ask me about</h3>
+              <p class="side-card__lead">When you get in touch for payment, I can confirm:</p>
+              <ul class="tick-list" id="pricing-ask"></ul>
+            </article>
+
+            <article class="side-card side-card--steps" data-reveal>
+              <h3><svg class="icon" aria-hidden="true"><use href="#i-lock"></use></svg> How buying works</h3>
+              <ol class="buy-steps">
+                <li><span>1</span><div><b>Choose “Contact Me for Payment”</b><p>It opens the inquiry form with a ready-made message.</p></div></li>
+                <li><span>2</span><div><b>Send your message</b><p>The form opens your own email app — nothing is sent or charged by this site.</p></div></li>
+                <li><span>3</span><div><b>Confirm details with the creator</b><p>You receive the current price, payment methods, instructions and access / onboarding information directly.</p></div></li>
+              </ol>
+            </article>
+
+            <div class="callout callout--warn callout--compact" data-reveal>
+              <svg class="icon" aria-hidden="true"><use href="#i-info"></use></svg>
+              <p><strong>What is not offered here:</strong> no online checkout, no subscription billing, no discounts or promo codes, and no purchase guarantees are advertised on this site. Payment methods are only confirmed privately by the creator.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================ RESOURCES -->
+    <section class="section resources" id="resources" aria-labelledby="resources-title">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <span class="eyebrow"><svg class="icon" aria-hidden="true"><use href="#i-external"></use></svg> Links &amp; Resources</span>
+          <h2 id="resources-title">Open resources &amp; <span class="grad-text">verified links</span></h2>
+          <p class="lead">These public open-source resources are listed for transparency and further learning. They are <strong>external projects</strong> — not bundled with Living AI Bot World, and nothing is installed automatically.</p>
+        </header>
+
+        <div class="resources-grid" id="resources-grid"></div>
+
+        <div class="resources-note callout callout--info" data-reveal>
+          <svg class="icon" aria-hidden="true"><use href="#i-info"></use></svg>
+          <div>
+            <p><strong>How they relate to the product:</strong> the v9.3 preview (in development) keeps licence notices for skills adapted from the first three repositories and marks each skill usable only after owner approval and when the required local software exists. Remotion, paid GenMedia API keys and the stick-figure capture harness are <em>not</em> installed or connected. The GitHub topic is a discovery listing only — each repository there has its own licence.</p>
+            <p class="resources-note__fine">Links were checked on December 25, 2026. The YouTube Automation Skill link uses the repository's current path; the originally supplied path returned 404.</p>
+          </div>
+        </div>
+
+        <div class="creator-links" data-reveal>
+          <h3><svg class="icon" aria-hidden="true"><use href="#i-globe"></use></svg> More from Jhon &amp; Stickman Productions</h3>
+          <div class="creator-links__row" id="creator-links"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================ PRODUCT INFORMATION -->
+    <section class="section product" id="product" aria-labelledby="product-title">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <span class="eyebrow"><svg class="icon" aria-hidden="true"><use href="#i-info"></use></svg> Product Information</span>
+          <h2 id="product-title">The straight facts, <span class="grad-text">no fine-print surprises</span></h2>
+          <p class="lead">Taken from the product's own documentation and test reports. If something is not built yet, it says so.</p>
+        </header>
+
+        <div class="product-grid">
+          <dl class="spec-list" data-reveal>
+            <div class="spec"><dt>Product name</dt><dd>Living AI Bot World</dd></div>
+            <div class="spec"><dt>Creator &amp; business</dt><dd>Jhon Marson D. Simbulas · Stickman Productions · General Santos City, Philippines</dd></div>
+            <div class="spec"><dt>Current version</dt><dd><strong>v9.0</strong> — app id <code>living-ai-bot-world-v9</code> · first release increment, local single-owner build</dd></div>
+            <div class="spec"><dt>In development</dt><dd><strong>v9.3 preview</strong> — 25-bot roster (adds Motion Graphics, YouTube Strategy and Voiceover Director workers), Skills Library &amp; Learning Center, independent bot workers with separate conversations and memory, parallel video pipeline. <em>Not shipped yet.</em></dd></div>
+            <div class="spec"><dt>Main purpose</dt><dd>A one-owner AI content, video and automation workspace: coordinate specialized bot workers, produce and review videos, track projects and approve important actions from a browser.</dd></div>
+            <div class="spec"><dt>How you access it</dt><dd>Runs as a local, login-protected web app on your Windows PC (local address <code>http://127.0.0.1:8765/</code>). Phones and tablets can connect privately through Tailscale while the server is running. No public cloud instance is included.</dd></div>
+            <div class="spec"><dt>System requirements</dt><dd>Windows PC · Python 3 · modern browser (Chrome / Edge tested) · FFmpeg + ffprobe for video renders · Pillow for art, covers and motion frames · Windows SAPI voices for Voice Lab · optional AI provider key · optional Tailscale for private remote access. Tested on Intel UHD 620 integrated graphics — no dedicated GPU required.</dd></div>
+            <div class="spec"><dt>AI provider</dt><dd>None bundled. With no provider, the Assistant uses a clearly labelled local rule-based planner and drafts start as templates. You may connect your own OpenAI, Anthropic, Gemini, Ollama or OpenAI-compatible endpoint; usage is billed by that provider.</dd></div>
+            <div class="spec"><dt>Supported devices</dt><dd>Desktop and laptop browsers (layouts QA-tested from 1024 to 1440 px wide) · Android and iPhone via mobile browser (mobile layout QA-tested at 390×844 in Chrome) · no installable Windows, Android or iOS packages exist yet.</dd></div>
+            <div class="spec"><dt>Included pipeline</dt><dd>Content-Bot companion pipeline: rights review, quality gates, daily caps, approval-gated publishing packets, manual YouTube Shorts upload by the operator, verified-only analytics checkpoints (24h / 72h / 7d).</dd></div>
+            <div class="spec"><dt>Not included</dt><dd>Cloud hosting or 24/7 operation when your PC is off · multi-customer accounts, invite codes or checkout · automatic publishing connectors (YouTube, TikTok, Facebook, Instagram) · AI video generation · video footage upload or trimming · Tagalog voiceover by default.</dd></div>
+            <div class="spec"><dt>Support &amp; contact</dt><dd>Directly from the creator — email, phone, Facebook and the inquiry form in the <a href="#contact">Contact section</a>. No ticket desk or paid support plan is advertised.</dd></div>
+            <div class="spec"><dt>This website</dt><dd>Static HTML, CSS and JavaScript. No cookies, no analytics, no third-party trackers and no external CDN. The inquiry form opens your own email app unless a form endpoint is configured.</dd></div>
+          </dl>
+
+          <aside class="release-card" data-reveal aria-label="Release status at a glance">
+            <h3>Release status at a glance</h3>
+            <div class="release-row release-row--live">
+              <span class="release-row__dot"></span>
+              <div>
+                <b>v9.0 — shipping now</b>
+                <p>Local single-owner release: city, 22-bot roster, Assistant, Video Studio, Voice Lab, Team Board, Approval Center, Admin &amp; Ops, Content-Bot pipeline.</p>
+              </div>
+            </div>
+            <div class="release-row release-row--preview">
+              <span class="release-row__dot"></span>
+              <div>
+                <b>v9.3 preview — in development</b>
+                <p>25-bot roster, independent workers with separate threads &amp; memory, Skills Library (17 skills), Learning Center, motion graphics, terse caveman voice. Shown on this site with preview labels only.</p>
+              </div>
+            </div>
+            <div class="release-row release-row--future">
+              <span class="release-row__dot"></span>
+              <div>
+                <b>Not built yet</b>
+                <p>Cloud hosting &amp; 24/7 operation, native mobile apps, multi-customer tenancy, online checkout, auto-publishing connectors, AI video generation, Tagalog TTS.</p>
+              </div>
+            </div>
+
+            <div class="release-reqs">
+              <h4>What your PC needs</h4>
+              <ul class="chip-list">
+                <li>Windows PC</li><li>Python 3</li><li>Modern browser</li><li>FFmpeg + ffprobe</li><li>Pillow</li><li>SAPI voices (English)</li><li>Optional: AI provider key</li><li>Optional: Tailscale</li>
+              </ul>
+            </div>
+
+            <a href="#faq" class="link-arrow">Read frequently asked questions <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================ FAQ -->
+    <section class="section faq" id="faq" aria-labelledby="faq-title">
+      <div class="container container--narrow">
+        <header class="section-head section-head--center" data-reveal>
+          <span class="eyebrow"><svg class="icon" aria-hidden="true"><use href="#i-chat"></use></svg> Frequently Asked Questions</span>
+          <h2 id="faq-title">Questions buyers <span class="grad-text">actually ask</span></h2>
+          <p class="lead">Clear answers based on what the product really does today.</p>
+        </header>
+
+        <div class="faq-list" id="faq-list" data-reveal>
+          <div class="faq-item">
+            <h3><button type="button" class="faq-q" aria-expanded="false" aria-controls="faq-a1" id="faq-q1"><span>What is Living AI Bot World?</span><svg class="icon faq-q__icon" aria-hidden="true"><use href="#i-chevron"></use></svg></button></h3>
+            <div class="faq-a" id="faq-a1" role="region" aria-labelledby="faq-q1"><div class="faq-a__inner"><p>Living AI Bot World is a local-first AI automation workspace wrapped in a living pixel-art city, created by Jhon Marson D. Simbulas of Stickman Productions. You coordinate specialized AI bot workers for planning, video production, quality checks and reporting from one browser window — with a Human Approval Center holding the important decisions. The current release is <strong>v9.0</strong>, a local single-owner build; the expanded v9.3 features shown on this page are in development.</p></div></div>
+          </div>
+          <div class="faq-item">
+            <h3><button type="button" class="faq-q" aria-expanded="false" aria-controls="faq-a2" id="faq-q2"><span>How does it work?</span><svg class="icon faq-q__icon" aria-hidden="true"><use href="#i-chevron"></use></svg></button></h3>
+            <div class="faq-a" id="faq-a2" role="region" aria-labelledby="faq-q2"><div class="faq-a__inner"><p>You send a prompt in the Assistant panel. Supported requests are understood by the local rule-based planner (or your connected AI provider) and handed to the Team Coordinator Bot, which divides the project into small single-owner tasks. Specialized bots work on their steps, Quality Bot runs real checks, you approve important actions in the Approval Center, and finished files — renders, captions, covers, reports and packets — land in your workspace. Actual capabilities depend on the tools and AI providers connected to your installation.</p></div></div>
+          </div>
+          <div class="faq-item">
+            <h3><button type="button" class="faq-q" aria-expanded="false" aria-controls="faq-a3" id="faq-q3"><span>Can I use it on my phone?</span><svg class="icon faq-q__icon" aria-hidden="true"><use href="#i-chevron"></use></svg></button></h3>
+            <div class="faq-a" id="faq-a3" role="region" aria-labelledby="faq-q3"><div class="faq-a__inner"><p>Yes, in a mobile browser. The interface is responsive (QA-tested at 390×844 with 44 px touch targets), and v9.0 can be operated from Android, iPhone and tablet browsers on the same private Tailscale tailnet after owner login. Your phone connects to the HQ server running on your PC. There is no app-store package yet, and the app is not exposed on the public internet.</p></div></div>
+          </div>
+          <div class="faq-item">
+            <h3><button type="button" class="faq-q" aria-expanded="false" aria-controls="faq-a4" id="faq-q4"><span>Does it need a computer?</span><svg class="icon faq-q__icon" aria-hidden="true"><use href="#i-chevron"></use></svg></button></h3>
+            <div class="faq-a" id="faq-a4" role="region" aria-labelledby="faq-q4"><div class="faq-a__inner"><p>Yes. The HQ server, video renders, local voice previews and data files run on a Windows PC. Phones and tablets are companions to that PC. If the PC sleeps or shuts down, the HQ stops. A cloud-hosted, always-on version is on the roadmap but is not built or deployed.</p></div></div>
+          </div>
+          <div class="faq-item">
+            <h3><button type="button" class="faq-q" aria-expanded="false" aria-controls="faq-a5" id="faq-q5"><span>Does it work without paid AI subscriptions?</span><svg class="icon faq-q__icon" aria-hidden="true"><use href="#i-chevron"></use></svg></button></h3>
+            <div class="faq-a" id="faq-a5" role="region" aria-labelledby="faq-q5"><div class="faq-a__inner"><p>To a meaningful degree, yes. No AI provider is bundled, and none is required for the core workspace: the Personal Assistant uses a clearly labelled local rule-based planner, Video Studio renders with local FFmpeg and Pillow, Voice Lab uses voices installed on Windows, and quality checks run locally. For open-ended conversation and AI-written drafts you can connect your own provider — OpenAI, Anthropic, Gemini, Ollama (local) or an OpenAI-compatible endpoint. Usage is billed by whichever provider you connect, never by this website.</p></div></div>
+          </div>
+          <div class="faq-item">
+            <h3><button type="button" class="faq-q" aria-expanded="false" aria-controls="faq-a6" id="faq-q6"><span>Can it produce videos?</span><svg class="icon faq-q__icon" aria-hidden="true"><use href="#i-chevron"></use></svg></button></h3>
+            <div class="faq-a" id="faq-a6" role="region" aria-labelledby="faq-q6"><div class="faq-a__inner"><p>Yes — real MP4 files rendered locally with FFmpeg inside Video Automation Studio. You can create projects, edit scene scripts and captions, generate storyboards, subtitles, voiceover and procedural music, swap in library visuals or your own uploaded images, and render previews and finals with QA checks. Be aware of the limits: scene art is procedural illustration, not AI-generated footage; scripts start from editable templates; only images can be uploaded (PNG/JPG/WEBP, up to 9 MB); trimming raw footage or generating AI video is not built yet.</p></div></div>
+          </div>
+          <div class="faq-item">
+            <h3><button type="button" class="faq-q" aria-expanded="false" aria-controls="faq-a7" id="faq-q7"><span>Can bots work together?</span><svg class="icon faq-q__icon" aria-hidden="true"><use href="#i-chevron"></use></svg></button></h3>
+            <div class="faq-a" id="faq-a7" role="region" aria-labelledby="faq-q7"><div class="faq-a__inner"><p>Yes. The Team Coordinator Bot splits a request into small single-owner tasks, runs independent tasks in parallel (up to four), keeps conflicting edits apart and tracks everything on the Team Board. In v9.0 the coordinator is a deterministic local planner: its drafts are templates, and AI-written output needs a connected provider. In the v9.3 preview (in development), bots gain independent worker threads with separate conversations, memory and automatic handoffs.</p></div></div>
+          </div>
+          <div class="faq-item">
+            <h3><button type="button" class="faq-q" aria-expanded="false" aria-controls="faq-a8" id="faq-q8"><span>Can I approve actions?</span><svg class="icon faq-q__icon" aria-hidden="true"><use href="#i-chevron"></use></svg></button></h3>
+            <div class="faq-a" id="faq-a8" role="region" aria-labelledby="faq-q8"><div class="faq-a__inner"><p>Yes — that is the core of the Human Approval Center. Publishing requests, code deploys, spending, staffing changes, city expansions and skill additions wait for your explicit, version-bound approval. Bots cannot approve anything. If deliverables change after an approval, the approval is automatically void.</p></div></div>
+          </div>
+          <div class="faq-item">
+            <h3><button type="button" class="faq-q" aria-expanded="false" aria-controls="faq-a9" id="faq-q9"><span>Can I use it when my laptop is off?</span><svg class="icon faq-q__icon" aria-hidden="true"><use href="#i-chevron"></use></svg></button></h3>
+            <div class="faq-a" id="faq-a9" role="region" aria-labelledby="faq-q9"><div class="faq-a__inner"><p>No. v9.0 runs on your PC, so when it sleeps or shuts down the HQ stops. Scheduled Content-Bot cycles also need that machine to be running. Cloud hosting and 24/7 operation are not built or deployed; they are listed as a future step, not a current promise.</p></div></div>
+          </div>
+          <div class="faq-item">
+            <h3><button type="button" class="faq-q" aria-expanded="false" aria-controls="faq-a10" id="faq-q10"><span>How much does it cost?</span><svg class="icon faq-q__icon" aria-hidden="true"><use href="#i-chevron"></use></svg></button></h3>
+            <div class="faq-a" id="faq-a10" role="region" aria-labelledby="faq-q10"><div class="faq-a__inner"><p>Listed price: <strong data-price>₱1,367</strong>. Payment methods, purchase instructions, availability and onboarding are arranged directly with the creator — there is no online checkout on this site. See the <a href="#pricing">Pricing section</a> for details.</p></div></div>
+          </div>
+          <div class="faq-item">
+            <h3><button type="button" class="faq-q" aria-expanded="false" aria-controls="faq-a11" id="faq-q11"><span>How do I purchase it?</span><svg class="icon faq-q__icon" aria-hidden="true"><use href="#i-chevron"></use></svg></button></h3>
+            <div class="faq-a" id="faq-a11" role="region" aria-labelledby="faq-q11"><div class="faq-a__inner"><p>Use the <a href="#contact">contact form</a> or any contact button. Messages sent from this site open in your own email app — nothing is charged or transmitted automatically. The creator replies with the current price, payment methods, purchase instructions, product access and installation or onboarding information. This website never collects payment details.</p></div></div>
+          </div>
+          <div class="faq-item">
+            <h3><button type="button" class="faq-q" aria-expanded="false" aria-controls="faq-a12" id="faq-q12"><span>How do I contact the creator?</span><svg class="icon faq-q__icon" aria-hidden="true"><use href="#i-chevron"></use></svg></button></h3>
+            <div class="faq-a" id="faq-a12" role="region" aria-labelledby="faq-q12"><div class="faq-a__inner"><p>Use any button in the <a href="#contact">Let’s talk</a> section — verified channels (email, phone, Facebook, TikTok, YouTube, Whop, LinkedIn, portfolio) are shown there, and unconfigured ones stay hidden. The inquiry form on this page is the quickest way to send your question with the product already filled in.</p></div></div>
+          </div>
+          <div class="faq-item">
+            <h3><button type="button" class="faq-q" aria-expanded="false" aria-controls="faq-a13" id="faq-q13"><span>Is it a multi-user SaaS or a one-time product?</span><svg class="icon faq-q__icon" aria-hidden="true"><use href="#i-chevron"></use></svg></button></h3>
+            <div class="faq-a" id="faq-a13" role="region" aria-labelledby="faq-q13"><div class="faq-a__inner"><p>It is neither a hosted SaaS nor an online checkout product. v9.0 is a <strong>local, single-owner release</strong>: one owner login, data stored on your own PC. Multi-customer workspaces, invite codes, purchases and per-customer isolation are not built yet — the app's Admin console lists them as explicit launch gaps. What you receive, and how access and onboarding are arranged, is confirmed directly with the creator.</p></div></div>
+          </div>
+          <div class="faq-item">
+            <h3><button type="button" class="faq-q" aria-expanded="false" aria-controls="faq-a14" id="faq-q14"><span>Does it speak Tagalog?</span><svg class="icon faq-q__icon" aria-hidden="true"><use href="#i-chevron"></use></svg></button></h3>
+            <div class="faq-a" id="faq-a14" role="region" aria-labelledby="faq-q14"><div class="faq-a__inner"><p>Partly. You can type Tagalog or Taglish requests, narration and captions — caption splitting works on whatever language you type, and a connected AI provider can answer in Tagalog or Taglish. The interface itself is English in v9.0. Tagalog voiceover needs a Filipino SAPI voice installed on your PC; none was installed on the tested machine, and the Voice Lab states that honestly.</p></div></div>
+          </div>
+        </div>
+
+        <p class="faq-more" data-reveal>Still have a question? <a href="#contact" class="link-arrow">Ask the creator directly <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a></p>
+      </div>
+    </section>
+
+    <!-- ============================================================ CONTACT & PAYMENT -->
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <header class="section-head section-head--center" data-reveal>
+          <span class="eyebrow"><svg class="icon" aria-hidden="true"><use href="#i-mail"></use></svg> Contact &amp; Payment</span>
+          <h2 id="contact-title">Interested in <span class="grad-text">Living AI Bot World?</span></h2>
+          <p class="lead">Contact me for pricing, payment instructions, and product access. Tell me a little about what you want to build and I’ll reply with the details.</p>
+        </header>
+
+        <div class="contact-grid">
+          <aside class="contact-card" data-reveal aria-label="Creator contact details">
+            <div class="owner">
+              <div class="owner__avatar" id="owner-avatar" aria-hidden="true">JS</div>
+              <div class="owner__meta">
+                <h3 id="owner-name">Jhon Marson D. Simbulas</h3>
+                <p id="owner-role">Creator &amp; Owner · Stickman Productions</p>
+                <p class="owner__loc"><svg class="icon" aria-hidden="true"><use href="#i-globe"></use></svg> <span id="owner-location">General Santos City, Philippines</span></p>
+              </div>
+            </div>
+
+            <h4 class="contact-card__label">Direct channels</h4>
+            <div class="channels" id="contact-channels"></div>
+
+            <div class="contact-card__note">
+              <svg class="icon" aria-hidden="true"><use href="#i-info"></use></svg>
+              <p>Only verified, active contact channels are listed here — nothing else is published.</p>
+            </div>
+
+            <div class="contact-card__prompt">
+              <h4>What to include in your message</h4>
+              <ul>
+                <li>Which product or feature you’re asking about</li>
+                <li>What you’d like to use it for</li>
+                <li>Your preferred contact channel</li>
+              </ul>
+            </div>
+          </aside>
+
+          <div class="form-card" data-reveal>
+            <div class="form-card__head">
+              <h3><svg class="icon" aria-hidden="true"><use href="#i-chat"></use></svg> Send an inquiry</h3>
+              <p>Fill this in and choose <strong>Send Inquiry</strong>. No account is needed and nothing is stored on this website.</p>
+            </div>
+
+            <form id="inquiry-form" novalidate>
+              <div class="field-row">
+                <div class="field">
+                  <label for="inq-name">Name <span class="req" aria-hidden="true">*</span></label>
+                  <input type="text" id="inq-name" name="name" autocomplete="name" maxlength="80" required placeholder="Your name">
+                </div>
+                <div class="field">
+                  <label for="inq-contact">Email or preferred contact <span class="req" aria-hidden="true">*</span></label>
+                  <input type="text" id="inq-contact" name="contact" maxlength="120" required placeholder="you@example.com or @yourhandle">
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="inq-product">Interested product</label>
+                <div class="select-wrap">
+                  <select id="inq-product" name="product"></select>
+                  <svg class="icon" aria-hidden="true"><use href="#i-chevron"></use></svg>
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="inq-message">Message <span class="req" aria-hidden="true">*</span></label>
+                <textarea id="inq-message" name="message" rows="5" maxlength="2000" required placeholder="Hi! I’d like to know more about Living AI Bot World…"></textarea>
+                <div class="field-hint"><span id="inq-count">0</span> / 2000 characters</div>
+              </div>
+
+              <p class="form-error" id="inq-error" role="alert" hidden></p>
+
+              <button type="submit" class="btn btn--primary btn--lg btn--block" id="inq-submit">
+                <svg class="icon" aria-hidden="true"><use href="#i-mail"></use></svg> <span>Send Inquiry</span>
+              </button>
+
+              <p class="form-mode" id="inq-mode"></p>
+
+              <div class="form-result" id="inq-result" role="status" aria-live="polite" hidden></div>
+            </form>
+
+            <noscript>
+              <p class="noscript-note">JavaScript is disabled in your browser, so the interactive bot cards, demo gallery, inquiry form and contact buttons cannot load. The written sections above remain readable — enable JavaScript to use the interactive parts and see the contact channels.</p>
+            </noscript>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================================================ FOOTER -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a class="brand" href="#home" aria-label="Living AI Bot World — back to top">
+          <img src="assets/icons/icon-192.png" width="38" height="38" alt="" class="brand__mark">
+          <span class="brand__text">
+            <span class="brand__name">Living AI Bot World</span>
+            <span class="brand__sub">by Stickman Productions</span>
+          </span>
+        </a>
+        <p>A local-first AI workspace and living pixel-art city by Jhon Marson D. Simbulas. <strong>v9.0</strong> is shipping now; v9.3 items on this page are in development and labelled as preview.</p>
+        <p class="footer__fine">This site is static HTML, CSS and JavaScript. No cookies, no analytics, no third-party trackers.</p>
+      </div>
+
+      <nav class="footer__col" aria-label="Explore">
+        <h4>Explore</h4>
+        <a href="#about">How it works</a>
+        <a href="#features">Features</a>
+        <a href="#city">Living City</a>
+        <a href="#bots">Meet the Bots</a>
+        <a href="#demo">Demo Showcase</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#product">Product Information</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <div class="footer__col">
+        <h4>Resources</h4>
+        <div id="footer-resources" class="footer__links"></div>
+      </div>
+
+      <div class="footer__col">
+        <h4>Contact</h4>
+        <div id="footer-contact" class="footer__links"></div>
+      </div>
+    </div>
+
+    <div class="container footer__bottom">
+      <p>© <span id="year">2026</span> Stickman Productions · Jhon Marson D. Simbulas. All rights reserved.</p>
+      <p class="footer__bottom-links">
+        <a href="#pricing">Pricing</a>
+        <a href="#contact">Contact</a>
+        <a href="#top" class="to-top-link">Back to top ↑</a>
+      </p>
+    </div>
+  </footer>
+
+  <!-- ============================================================ floating back-to-top -->
+  <button type="button" class="to-top" id="to-top" aria-label="Back to top" hidden>
+    <svg class="icon" aria-hidden="true"><use href="#i-arrow-up"></use></svg>
+  </button>
+
+  <!-- ============================================================ bot detail dialog -->
+  <dialog class="modal" id="bot-modal" aria-labelledby="bot-modal-name">
+    <div class="modal__card">
+      <button type="button" class="modal__close" data-close-dialog aria-label="Close bot details">
+        <svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg>
+      </button>
+      <div class="bot-modal__head">
+        <div class="bot-modal__art" id="bot-modal-art"></div>
+        <div class="bot-modal__title">
+          <span class="badges" id="bot-modal-badges"></span>
+          <h3 id="bot-modal-name">Bot</h3>
+          <p id="bot-modal-role">Role</p>
+          <p class="bot-modal__room" id="bot-modal-room"></p>
+        </div>
+      </div>
+      <p class="bot-modal__blurb" id="bot-modal-blurb"></p>
+      <div class="bot-modal__block">
+        <h4>Skills</h4>
+        <div class="tags" id="bot-modal-skills"></div>
+      </div>
+      <div class="bot-modal__block bot-modal__example">
+        <h4>Example task</h4>
+        <p id="bot-modal-example"></p>
+      </div>
+      <div class="bot-modal__block">
+        <h4>Availability</h4>
+        <p id="bot-modal-availability"></p>
+      </div>
+      <div class="modal__actions">
+        <a href="#contact" class="btn btn--primary" id="bot-modal-ask" data-close-dialog>Ask about this bot <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a>
+        <button type="button" class="btn btn--ghost" data-close-dialog>Close</button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- ============================================================ lightbox dialog -->
+  <dialog class="modal modal--lightbox" id="lightbox" aria-labelledby="lightbox-title">
+    <div class="modal__card modal__card--lightbox">
+      <button type="button" class="modal__close" data-close-dialog aria-label="Close preview">
+        <svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg>
+      </button>
+      <div class="lightbox__stage">
+        <button type="button" class="lightbox__nav lightbox__nav--prev" id="lightbox-prev" aria-label="Previous preview">
+          <svg class="icon" aria-hidden="true"><use href="#i-chevron-left"></use></svg>
+        </button>
+        <img id="lightbox-img" alt="">
+        <button type="button" class="lightbox__nav lightbox__nav--next" id="lightbox-next" aria-label="Next preview">
+          <svg class="icon" aria-hidden="true"><use href="#i-chevron-right"></use></svg>
+        </button>
+      </div>
+      <div class="lightbox__meta">
+        <span class="badge badge--live" id="lightbox-tag">In v9.0</span>
+        <h3 id="lightbox-title">Preview</h3>
+        <p id="lightbox-caption"></p>
+        <p class="lightbox__count" id="lightbox-count"></p>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- ============================================================ city map dialog -->
+  <dialog class="modal modal--lightbox" id="map-dialog" aria-labelledby="map-dialog-title">
+    <div class="modal__card modal__card--lightbox">
+      <button type="button" class="modal__close" data-close-dialog aria-label="Close city map">
+        <svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg>
+      </button>
+      <div class="lightbox__stage lightbox__stage--map">
+        <img src="assets/images/city-map.webp" width="1400" height="1290" loading="lazy" decoding="async" alt="Full city map of Living AI Bot World: office rooms at the top right, a high street of shops and cafés, residential homes and a recreation district with park, arcade, basketball court, picnic garden, shared living house, swimming pool, cinema and fountain plaza.">
+      </div>
+      <div class="lightbox__meta">
+        <span class="badge badge--live">City artwork</span>
+        <h3 id="map-dialog-title">Full city layout</h3>
+        <p>Every room is a real place in the local build: the office block in the upper right, the high street through the middle, and the residential and recreation districts along the bottom.</p>
+      </div>
+    </div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <noscript>
+    <div class="noscript-banner">This website works best with JavaScript enabled — it powers the bot cards, filters, gallery, FAQ and inquiry form. Core written content remains readable without it.</div>
+  </noscript>
+</body>
+</html>
