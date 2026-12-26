@@ -18,7 +18,7 @@ window.LABW_CONFIG = {
     previewVersion: "v9.3 preview",
     // Live public URL of this website (GitHub Pages, deployed Dec 25, 2026).
     // Shown as the "Official website" contact button. Empty hides the button.
-    publicUrl: "https://nahhhjhon.github.io/living-ai-bot-world/",
+    publicUrl: "https://simsystemautomation.com/",
     defaultTitle: "Living AI Bot World — Your AI Team. Your Living City. Your Automation Studio."
   },
 
